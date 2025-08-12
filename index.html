@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions in JavaScript</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+        <style>
+
+            .variable{
+                display: flex;
+                justify-content: space-around;
+                flex-direction: row;
+            }
+
+            .buttons{
+                display: flex;
+                justify-content: space-evenly;
+                flex-direction: row;
+            }
+
+        </style>
+    </head>
+
+    <body style="text-align: center; background-color: antiquewhite;" class="container">
+        <h1 id="heading" style="margin-top: 50px;"></h1>
+
+        <div class="variable" style="margin-top: 50px;">
+        <h2>x = 40</h2>
+        <h2>y = 8</h2>
+        </div>
+
+        <div class="buttons" style="margin-top: 50px;">
+
+        <button onclick="add(40,8)" class="btn btn-success box shadow">Add me</button>
+        <button onclick="substract(40,8)" class="btn btn-primary box shadow"">Substract me</button>
+        <button onclick="multiply(40,8)" class="btn btn-warning box shadow"">Multiply me</button>
+        <button onclick="divide(40,8)" class="btn btn-danger box shadow"">Divide me</button>
+
+        </div>
+
+        <h3 id="result1" style="margin-top: 50px;" class="card shadow"></h3>
+
+        <button onclick="reset()" class="btn btn-secondary" style="margin-top: 50px; border-radius: 40px;">Reset</button>
+
+    <script>
+            function head(){
+                document.getElementById("heading").innerHTML = "Welcome to Functions in JavaScript"
+            }
+            head()
+
+            function add(x,y){
+                var c = x + y
+                document.getElementById("result1").innerHTML = "The result of x + y is : " +c
+            }
+
+            function substract(x,y) {
+                var d = x - y
+                document.getElementById("result1").innerHTML = "The result of x - y is : " + d
+                }
+
+
+            function multiply(x, y) {
+                var e = x * y
+                document.getElementById("result1").innerHTML = "The result of x * y is : " + e
+            }
+
+
+            function divide(x, y) {
+                var f = x / y
+                document.getElementById("result1").innerHTML = "The result of x / y is : " + f
+            }
+
+            function reset(){
+                document.getElementById("result1").innerHTML = ""
+            }
+
+    </script>
+
+    </body>
+</html>
